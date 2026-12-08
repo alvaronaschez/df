@@ -5,8 +5,6 @@ vim.cmd([[
   set clipboard=unnamedplus
   set nofoldenable
 
-  color slate
-
   set colorcolumn=80
   highlight ColorColumn cterm=NONE ctermbg=236
 
@@ -21,6 +19,14 @@ vim.cmd([[
   let g:c_syntax_for_h = 1
 ]])
 
+-- toogle diagnostics using <space>ud
+vim.g.mapleader = " "
+vim.g.maplocalleader = " "
+vim.keymap.set("n", "<leader>ud", function()
+  vim.diagnostic.enable(not vim.diagnostic.is_enabled())
+end, { desc = "Toggle diagnostics" })
+
+-- plugins
 vim.pack.add({
   'https://github.com/neovim/nvim-lspconfig',
   'https://github.com/lewis6991/gitsigns.nvim',

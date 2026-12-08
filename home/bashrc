@@ -10,6 +10,7 @@ export EDITOR=nvim
 export VISUAL=nvim
 
 alias ..='cd ..'
+alias ll='ls -l'
 alias la='ls -la'
 alias l1='ls -1'
 
