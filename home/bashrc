@@ -1,6 +1,7 @@
 set -o vi
 set keyseq-timeout 10
 bind 'Control-l: clear-screen'
+bind 'set bell-style none'
 GREEN='\[\e[32m\]'
 RESET='\[\e[0m\]'
 PS1="${GREEN}\w \$ ${RESET}"
