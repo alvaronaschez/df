@@ -13,7 +13,12 @@ alias ll='ls -l'
 alias la='ls -la'
 alias l1='ls -1'
 
-export PROMPT_COMMAND='history -a; history -n'
-export HISTCONTROL=ignoreboth:erasedups
-
 alias lvim='NVIM_APPNAME=lvim nvim'
+
+#export PROMPT_COMMAND='history -a; history -n'
+#export HISTCONTROL=ignoreboth:erasedups
+shopt -s histappend
+HISTSIZE=100000
+HISTFILESIZE=200000
+PROMPT_COMMAND="history -a; history -n"
+
