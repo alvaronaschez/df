@@ -9,6 +9,7 @@ PS1="${GREEN}\w \$ ${RESET}"
 export EDITOR=nvim
 export VISUAL=nvim
 
+alias ls='ls --color=auto'
 alias ..='cd ..'
 alias ll='ls -l'
 alias la='ls -la'
@@ -17,9 +18,9 @@ alias l1='ls -1'
 alias lvim='NVIM_APPNAME=lvim nvim'
 
 #export PROMPT_COMMAND='history -a; history -n'
-#export HISTCONTROL=ignoreboth:erasedups
-shopt -s histappend
 HISTSIZE=100000
 HISTFILESIZE=200000
+export HISTCONTROL=ignoreboth:erasedups
+shopt -s histappend
 PROMPT_COMMAND="history -a; history -n"
 
