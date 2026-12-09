@@ -1,0 +1,17 @@
+GREEN=$'\e[32m'
+RESET=$'\e[0m'
+
+# PROMPT="%~ $ "
+PROMPT="${GREEN}%~ $ ${RESET}"
+
+EDITOR=nvim
+VISUAL=nvim
+
+alias la="ls -a"
+alias ll="ls -l"
+alias l1="ls -1"
+alias ..="cd .."
+
+bindkey -v
+bindkey ^R history-incremental-search-backward
+bindkey ^S history-incremental-search-forward

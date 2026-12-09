@@ -1,10 +1,9 @@
 set -o vi
 set keyseq-timeout 10
 bind 'Control-l: clear-screen'
-PS1='\[\e[32m\]\w \$ \[\e[0m\]'
-
-# export EXINIT="$(printf 'led:&1\007:led')"
-# alias vi=nextvi
+GREEN='\[\e[32m\]'
+RESET='\[\e[0m\]'
+PS1="${GREEN}\w \$ ${RESET}"
 
 export EDITOR=nvim
 export VISUAL=nvim
