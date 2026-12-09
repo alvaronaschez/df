@@ -5,9 +5,10 @@ bind 'set bell-style none'
 GREEN='\[\e[32m\]'
 RESET='\[\e[0m\]'
 PS1="${GREEN}\w \$ ${RESET}"
+unset GREEN RESET
 
-export EDITOR=nvim
-export VISUAL=nvim
+EDITOR=nvim
+VISUAL=nvim
 
 alias ls='ls --color=auto'
 alias ..='cd ..'
@@ -17,10 +18,9 @@ alias l1='ls -1'
 
 alias lvim='NVIM_APPNAME=lvim nvim'
 
-#export PROMPT_COMMAND='history -a; history -n'
+HISTCONTROL=ignoreboth:erasedups
+shopt -s histappend
 HISTSIZE=100000
 HISTFILESIZE=200000
-export HISTCONTROL=ignoreboth:erasedups
-shopt -s histappend
 PROMPT_COMMAND="history -a; history -n"
 
