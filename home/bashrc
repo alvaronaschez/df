@@ -24,6 +24,10 @@ HISTSIZE=100000
 HISTFILESIZE=200000
 PROMPT_COMMAND="history -a; history -n"
 
+if [[ ":$PATH:" != *":$HOME/.local/bin:"* ]]; then
+  export PATH="$HOME/.local/bin:$PATH"
+fi
+
 if [[ "$OSTYPE" == "darwin"* ]]; then
     export BASH_SILENCE_DEPRECATION_WARNING=1
 fi
