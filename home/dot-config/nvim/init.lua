@@ -64,6 +64,11 @@ vim.pack.add({
 --let g:tagbar_ctags_bin="uctags"
 --vim.g.tagbar_ctags_bin="uctags"
 -- in debian: sudo apt install universal-ctags
+if vim.uv.os_uname().sysname == "Darwin" then
+	vim.g.tagbar_ctags_bin="/opt/homebrew/bin/ctags"
+elseif vim.uv.os_uname().sysname == "OpenBSD" then
+	vim.g.tagbar_ctags_bin="uctags"
+end
 
 -- apt install clangd
 vim.lsp.enable('clangd')
