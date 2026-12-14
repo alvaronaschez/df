@@ -77,12 +77,13 @@ vim.lsp.enable('clangd')
 vim.lsp.enable('jdtls')
 
 -- npm install -g pyright
+-- pip install pyright
 vim.lsp.enable('pyright')
 -- pip install "python-lsp-server[all]" && pip install pylsp-mypy
 -- vim.lsp.enable('pylsp')
 
 -- npm install -g typescript typescript-language-server
--- vim.lsp.enable('ts_ls')
+vim.lsp.enable('ts_ls')
 
 -- npm install -g @postgres-language-server/cli
 -- vim.lsp.enable('postgres_lsp')
