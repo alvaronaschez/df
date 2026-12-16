@@ -47,7 +47,7 @@ vim.pack.add({
   --'https://github.com/esmuellert/codediff.nvim',
   'https://github.com/dlyongemallo/diffview-plus.nvim',
 
-  -- 'https://github.com/iamcco/markdown-preview.nvim', -- run :call mkdp#util#install() to complete installation process
+  'https://github.com/iamcco/markdown-preview.nvim', -- run :call mkdp#util#install() to complete installation process
   -- 'https://github.com/MeanderingProgrammer/render-markdown.nvim',
 })
 
