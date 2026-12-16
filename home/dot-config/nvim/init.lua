@@ -13,6 +13,7 @@ vim.cmd([[
           autocmd Filetype c\|cpp setlocal sw=2 sts=2 et fdm=syntax
           autocmd Filetype python setlocal sw=4 sts=4 et fdm=indent
           autocmd Filetype java\|javascript\|typescript setlocal sw=2 sts=2 et fdm=syntax
+          autocmd Filetype toml setlocal sw=2 sts=2 et
   augroup END
   
   " this should be adjusted depending on the project: c -> 1, cpp -> 0
