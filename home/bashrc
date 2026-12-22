@@ -15,10 +15,12 @@ VISUAL="$EDITOR"
 export EDITOR VISUAL
 
 alias ls='ls --color=auto'
-alias ..='cd ..'
 alias ll='ls -l'
 alias la='ls -la'
 alias l1='ls -1'
+alias ..='cd ..'
+alias ...='cd ../..'
+alias ....='cd ../../..'
 
 HISTCONTROL=ignoreboth:erasedups
 shopt -s histappend

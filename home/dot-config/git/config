@@ -7,3 +7,7 @@
 	editor = nvim
 [push]
 	autoSetupRemote = true
+[diff]
+	tool = nvimdiff
+[difftool]
+	prompt = false
