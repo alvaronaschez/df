@@ -1,10 +1,3 @@
-# interactive shell guard
-[[ $- == *i* ]] || return
-
-set -o vi
-bind 'set keyseq-timeout 100'
-bind 'Control-l: clear-screen'
-bind 'set bell-style none'
 __prompt_git() {
   # falls back to the commit hash on a detached HEAD
   local branch=$(git symbolic-ref --short -q HEAD 2>/dev/null || git rev-parse --short HEAD 2>/dev/null)
@@ -34,35 +27,3 @@ __prompt_git() {
 
   echo " ($branch)"
 }
-
-GREEN='\[\e[32m\]'
-BLUE='\[\e[34m\]'
-RESET='\[\e[0m\]'
-PS1="${GREEN}\w${BLUE}\$(__prompt_git)${GREEN} \\$ ${RESET}"
-unset GREEN BLUE RESET
-
-EDITOR=nvim
-VISUAL="$EDITOR"
-export EDITOR VISUAL
-
-alias ls='ls --color=auto'
-alias ll='ls -l'
-alias la='ls -la'
-alias l1='ls -1'
-alias ..='cd ..'
-alias ...='cd ../..'
-alias ....='cd ../../..'
-
-HISTCONTROL=ignoreboth:erasedups
-shopt -s histappend
-HISTSIZE=100000
-HISTFILESIZE=200000
-PROMPT_COMMAND="history -a; history -n"
-
-if [[ ":$PATH:" != *":$HOME/.local/bin:"* ]]; then
-  export PATH="$HOME/.local/bin:$PATH"
-fi
-
-if [[ "$OSTYPE" == "darwin"* ]]; then
-    export BASH_SILENCE_DEPRECATION_WARNING=1
-fi
