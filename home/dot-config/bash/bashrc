@@ -12,6 +12,7 @@ source "${BASH_SOURCE[0]%/*}/git-prompt.bash"
 GREEN='\[\e[32m\]'
 BLUE='\[\e[34m\]'
 RESET='\[\e[0m\]'
+# PS1="${GREEN}\w \\$ ${RESET}"
 PS1="${GREEN}\w${BLUE}\$(__prompt_git)${GREEN} \\$ ${RESET}"
 unset GREEN BLUE RESET
 
