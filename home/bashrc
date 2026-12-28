@@ -5,10 +5,20 @@ set -o vi
 bind 'set keyseq-timeout 100'
 bind 'Control-l: clear-screen'
 bind 'set bell-style none'
+__prompt_git() {
+  local branch=$(git branch --show-current 2>/dev/null)
+  [[ $branch ]] || return
+  [[ $(git status --porcelain 2>/dev/null) ]] && branch+='*'
+  local behind=$(git rev-list --count 'HEAD..@{upstream}' 2>/dev/null)
+  (( behind > 0 )) && branch+=" ⇣$behind"
+  echo " ($branch)"
+}
+
 GREEN='\[\e[32m\]'
+BLUE='\[\e[34m\]'
 RESET='\[\e[0m\]'
-PS1="${GREEN}\w \\$ ${RESET}"
-unset GREEN RESET
+PS1="${GREEN}\w${BLUE}\$(__prompt_git)${GREEN} \\$ ${RESET}"
+unset GREEN BLUE RESET
 
 EDITOR=nvim
 VISUAL="$EDITOR"
