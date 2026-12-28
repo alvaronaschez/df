@@ -1,4 +1,7 @@
 home/dot-config/vim/plugged/
 home/dot-config/vim/.netrwhist
+
 home/dot-config/vis/plugins
 
+home/dot-config/yazi/plugins/*
+!home/dot-config/yazi/plugins/my-*.yazi/
