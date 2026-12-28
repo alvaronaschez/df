@@ -7,6 +7,7 @@ vim.cmd([[
 
   set colorcolumn=80
   highlight ColorColumn cterm=NONE ctermbg=236
+  color slate
 
   augroup language_dependant_settings
           autocmd!
