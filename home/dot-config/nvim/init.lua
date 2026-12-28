@@ -31,6 +31,7 @@ end, { desc = "Toggle diagnostics" })
 vim.pack.add({
   'https://github.com/neovim/nvim-lspconfig',
   'https://github.com/lewis6991/gitsigns.nvim',
+  'https://github.com/nvim-mini/mini.diff',
   'https://github.com/preservim/tagbar',
   'https://github.com/tpope/vim-fugitive',
   'https://github.com/pechorin/any-jump.vim',
@@ -102,3 +103,6 @@ vim.lsp.enable('rust_analyzer')
 local on_attach = function(client, bufnr)
   vim.treesitter.stop(bufnr)
 end
+
+require('mini.diff').setup()
+
